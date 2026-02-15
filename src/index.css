@@ -1,0 +1,102 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  color: #000;
+}
+
+a {
+  color: inherit;
+}
+
+.app {
+  padding: 20px;
+}
+
+.users-page,
+.user-details {
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+.users-page_container,
+.user-details_container {
+  background: #fff;
+  border: 1px solid #d0d0d0;
+  padding: 20px;
+}
+
+.users-page_title {
+  margin: 0 0 20px;
+}
+
+.users-page_grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.users-page_state,
+.user-details_state {
+  margin: 10px 0;
+}
+
+.users-page_state_error,
+.user-details_state_error {
+  color: #d10000;
+}
+
+.user-card {
+  background: #fff;
+  border: 1px solid #b0b0b0;
+  padding: 12px;
+  width: 280px;
+}
+
+.user-card:hover {
+  background: #ffe5e5;
+}
+
+.user-card_name {
+  margin: 0 0 10px;
+}
+
+.user-card_item,
+.user-details_item {
+  margin: 6px 0;
+}
+
+.user-card_label,
+.user-details_label {
+  font-weight: 700;
+}
+
+.user-card_button,
+.user-details_back {
+  display: inline-block;
+  margin-top: 10px;
+  background: #d10000;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 10px;
+  border: 1px solid #a00000;
+}
+
+.user-card_button:hover,
+.user-details_back:hover {
+  background: #a00000;
+}
+
+.user-details_card {
+  margin-top: 12px;
+  border: 1px solid #b0b0b0;
+  padding: 20px;
+}
+
+.user-details_title {
+  margin: 0 0 10px;
+}
